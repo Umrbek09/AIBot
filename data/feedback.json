@@ -1,0 +1,317 @@
+[
+    {
+        "mijoz_fikri": "Vizitkalar dizayni zamonaviy emas, yangilik kerak.",
+        "ai_javobi": "Sizga minimalistik va hozirgi trendlarga mos dizayn namunalarini ko‘rsatishimiz mumkin. Qanday uslub yoqadi?"
+    },
+    {
+        "mijoz_fikri": "Bukletlar sifati past, ranglar to‘g‘ri chiqmagan.",
+        "ai_javobi": "Rang kalibrovkasini sozlab, yuqori sifatli qog‘ozda chop etish variantlarini taklif qilamiz. Sinov nusxasi kerakmi?"
+    },
+    {
+        "mijoz_fikri": "Buyurtma kechikdi, vaqtida tayyor bo‘lmadi.",
+        "ai_javobi": "Kechiktirish uchun uzr so‘raymiz. Sizga 10% chegirma beramiz va keyingi buyurtmalaringiz uchun tezkor xizmatni kafolatlaymiz."
+    },
+    {
+        "mijoz_fikri": "Logotipimiz noto‘g‘ri joylashtirilgan.",
+        "ai_javobi": "Logotip joylashuvini yangilab beramiz. Siz tasdiqlagan joylashuv bo‘yicha barcha materiallar qayta tayyorlanadi."
+    },
+    {
+        "mijoz_fikri": "Narxlar boshqa firmalarga qaraganda qimmat.",
+        "ai_javobi": "Narxlarimiz sifat va xizmat kafolatlari bilan asoslanadi. Ammo byudjetingizga mos individual yechimlarimiz ham mavjud."
+    },
+    {
+        "mijoz_fikri": "Ofis manzilini topish qiyin bo‘ldi.",
+        "ai_javobi": "Endi manzilni Telegram orqali xaritada yuboramiz va GPS yo‘riqnomalarini taqdim qilamiz."
+    },
+    {
+        "mijoz_fikri": "Operator javob bermadi, uzoq kutdim.",
+        "ai_javobi": "Kechirasiz, bu holat uchun uzr so‘raymiz. AI yordamchimiz sizga doim javob berishga tayyor."
+    },
+    {
+        "mijoz_fikri": "Material sifati kutganimdan past bo‘ldi.",
+        "ai_javobi": "Yangi namunaviy materiallar bilan tanishishingizni tavsiya qilamiz. Qaysi turdagi qog‘ozni afzal bilasiz?"
+    },
+    {
+        "mijoz_fikri": "Bannerlar kech yetkazildi.",
+        "ai_javobi": "Logistika muammosi bo‘lgan. Endilikda 24 soat ichida yetkazish xizmati joriy qilindi."
+    },
+    {
+        "mijoz_fikri": "Buyurtma holatini bilish qiyin.",
+        "ai_javobi": "Buyurtma tracking tizimi joriy qilindi. Telegram orqali real vaqt yangilanishlarni olishingiz mumkin."
+    },
+    {
+        "user_feedback": "Senga aytdim",
+        "ai_response": "Tabriklayman, mening ishim bu tarz so'zlar bilan ishlashni o'rganish va ularni tushunish. Agar boshqa savollar yoki fikrlar bo'lsa, menga yozing!",
+        "timestamp": 3203.218
+    },
+    {
+        "user_feedback": "Qalaysan?",
+        "ai_response": "Salom! Mening ismim Avtomat. Sizning savollaringizni qo'llab-quvvatlashga tayyormanku. Nima haqida murojaat qilmoqchisiz?",
+        "timestamp": 3221.437
+    },
+    {
+        "user_feedback": "Amir temur haqida yoz",
+        "ai_response": "Amir Temur, 14-15 asrlarda yashagan vaqti o'zida bir nechta mamlakatlarni birlashtirgan va buyuk imperiyani quruvchi shahzoda va diktator bo'lib mashhur. O'zbekiston hududida 1336-yilda tug'ilgan va 1405-yilda vafot etgan Amir Temur jangchi va siyosatchi bo'lib mashhur bo'lgan. Uning hukmdoriyati davrida madaniy, ilmiy va san'atiy rivojlanish yuzaga keldi va uning davlati \"Temurid imperiyasi\" nomi bilan mashhur bo'ldi. Amir Temur tarixda \"Temur qonuni\" deb ham ataladi.",
+        "timestamp": 3237.687
+    },
+    {
+        "user_feedback": "Poligrafiya haqinda ayt, qanday qogʻoz olishim mumkin",
+        "ai_response": "Poligrafiya, yoki matbuot muammolari, matbuot ishi sifatida ham nomlangan texnologiyadir. Poligrafiya protsessida qog'oz olish uchun har qanday matbuot materiallari ishlatiladi. Matbuot usullari orasida ofset basma, flekso basma, sitotis, litografiya kabi usullar ko'p ishlatiladi. Qog'oz olish jarayonida matbuotni istalgan shaklda, rangda va hajmda ishlab chiqarish mumkin. Bu jarayon matbuot materiallarini oʻtkazish, kesib chiqish va baskilashning bir qismini oʻz ichiga oladi.",
+        "timestamp": 18309.281
+    },
+    {
+        "user_feedback": "Alo",
+        "ai_response": "Salom! Sizga qanday yordam bera olishim mumkin?",
+        "timestamp": 18366.062
+    },
+    {
+        "user_feedback": "Qandaysan?",
+        "ai_response": "Salom! Men yaxshi, rahmat. Sizni qanday yordam bera olishim mumkin?",
+        "timestamp": 18411.64
+    },
+    {
+        "user_feedback": "Menga poligrafiyada yordaming kerak",
+        "ai_response": "Tabii, qaysi mavzuda yordam kerak? Matnlar, dizayn, korrektura yoki boshqa narsalar haqida yordam bera olaman. Iltimos, qaysi konkretni savol yoki masala bo'yicha yordam bera olaman?",
+        "timestamp": 18431.312
+    },
+    {
+        "user_feedback": "Ofis manzilini topish qiyin boвЂldi",
+        "ai_response": "Manzilingizni aniqlash uchun ofis nomeringiz, ko'chasi, shahri yoki uning yaqinida joylashgan markaziy nuqta haqida ma'lumot berishingiz mumkin. So'rangiz bo'yicha yordam bera olaman.",
+        "timestamp": 18500.593
+    },
+    {
+        "user_feedback": "Sanoatchilar ko'chasi",
+        "ai_response": "\"Sanoatchilar ko'chasi\" nomli qishloqni ko'rish uchun qoraqalpoq yurtidagi quyoshli joylardan biri sifatida taniladi. Bu qishloq Olot tumani shahrida joylashgan bo'lib, uning nomi Olot tumani sanoatchilari ko'chasi. Bu joy o'zining sovuq iqlimi, qizil tozalari va tabiat manzaralari bilan mashhur. Bu joyning turar joyi o'rtacha aylanadi va turli xil sanoat korxonalariga ega. Eski va yangi uy turlari, kichik butiklar va milliy taomlar yengil joylarda joylashgan. Sanoatchilar ko'chasi bo'ylab san'atkarlar, sanoatchilar va turistlar odatda o'z sayohatlarini o'tkazishadi.",
+        "timestamp": 18521.203
+    },
+    {
+        "user_feedback": "Menga qanday kartonni maslahat berasan?",
+        "ai_response": "Tabii, men sizga yordam bera olaman. Karton tanlashda quyidagi nukta muhim:\n\n1. **Mahsulot turi:** Siz LC karton, HC karton yoki boshqa turdagi kartonlar o‘rtasidan tanlov qilishingiz kerak. LC karton, yengil va qulaydir, HC karton esa qisqa muddatli mahsulotlar uchun yaxshi variant bo‘lishi mumkin.\n\n2. **Texnik xususiyatlar:** Kartonning qalinligi, yog‘ilishi, rangi, yuzasi va boshqa texnik xususiyatlari siz uchun muhim bo‘lishi mumkin. Masalan, LC karton qalin emas, ammo HC karton undan qalinroq bo‘ladi.\n\n3. **Mijoz talablari:** Mijozlar qanday mahsulot kutishadi? Agar ular ko‘proq ko‘rsatishni istasalar, yorqin va rangli kartonlarni tavsiya qilish mumkin.\n\n4. **Mablag‘:** O‘zingizga mos mablag‘da karton tanlashni unutmang. LC kartonlar kabi arzon karton",
+        "timestamp": 19093.328
+    },
+    {
+        "user_feedback": "Operator javob bermadi, uzoq kutdim.",
+        "ai_response": "Kechirasiz, operatorimizning javobini kutishda sabr qilishingizni so‘rayman. Agar boshqa savollaringiz bo‘lsa, menga yozishingiz mumkin. Sizga qanday yordam bera olishim mumkin?",
+        "timestamp": 19131.593
+    },
+    {
+        "user_feedback": "Narxlar boshqa firmalarga qaraganda qimmat.",
+        "ai_response": "Matbaa Paper kompaniyasi sifatli mahsulotlar va xizmatlar taklif etadi. Bizning mahsulotlarimiz yuqori sifatli va ishonchli bo‘lib, sifatli kartonlar, ofset bosma, laminatsiya, kesish xizmatlari va boshqa xizmatlar bilan ta’minlanadi. Bizning narxlari bo‘shaga qaraganda qimmatroq bo‘lsa-da, sifat va xizmatlarimiz uchun qimmatli va arzon narxlarni ta’minlashga harakat qilamiz. Biz mijozlarga sifatli mahsulotlar va xizmatlar bilan ishonchli va sodda xizmat ko‘rsatishga intilamiz. Agar siz sifatli mahsulotlar va yaxshi xizmatlarga ehtiyoj qilsangiz, bizning kompaniyamiz sizga qulay va foydali xizmat ko‘rsatish uchun tayyor.",
+        "timestamp": 19159.671
+    },
+    {
+        "user_feedback": "Ofis manzilini topish qiyin bo‘ldi.",
+        "ai_response": "Uzr, ofis manzilingizni topishda yordam bera olmayman. Matbaa Paper kompaniyasining ofis manzili haqida ma'lumot olish uchun iltimos, kompaniyamizning rasmiy veb-saytiga yoki aloqa telefon raqamlariga murojaat qiling. Raqam va manzil ma'lumotlari uchun kompaniyamizning veb-saytini ziyon qiling. Rahmat!",
+        "timestamp": 19190.359
+    },
+    {
+        "user_feedback": "Material sifati kutganimdan past bo‘ldi",
+        "ai_response": "Uzr, sizning murojaatingizga qanday yordam bera olishim mumkin? Siz qaysi material haqida ma'lumot olishni istaysiz? Matbaa Paper kompaniyasining LC karton, HC karton yoki boshqa turdagi mahsulotlari haqida ma'lumot berishni istasangiz, menga so'rang, menga yordam bering.",
+        "timestamp": 19215.89
+    },
+    {
+        "user_feedback": "Bannerlar kech yetkazildi.",
+        "ai_response": "Kech yetkazilgan bannerlar uchun maqbul! Kechirasiz, lekin sizning savolingizga qo'shimcha ma'lumot berishingiz mumkinmi? Bannerlar qanday turda - LC karton, HC karton yoki boshqa materialdan yaratilganmi? O'lchamlari va dizayni haqida qisqa ma'lumot bering, men sizga yordam bera olaman.",
+        "timestamp": 19236.984
+    },
+    {
+        "user_feedback": "Sen o'zi nega ishlab chiqilgansan?",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiyman. Men sizga kompaniya haqida ma'lumot, mahsulotlar turlari, xususiyatlari va xizmatlar to'g'risida yordam beraman. Agar sizning savollaringiz bo'lsa, menga yozishingiz mumkin. Rahmat!",
+        "timestamp": 19266.656
+    },
+    {
+        "user_feedback": "Sen bilan boshqa mavzularda ham gaplasha olamizmi?",
+        "ai_response": "Uzr, lekin men faqat Matbaa Paper kompaniyasining mahsulotlari va xizmatlari haqida ma’lumot berishim mumkin. Boshqa mavzular haqida gaplashish uchun boshqa yordamchilarga murojaat qiling. Agar sizda Matbaa Paper kompaniyasiga oid savollar bo'lsa, menga yozishingiz mumkin. Rahmat!",
+        "timestamp": 19295.781
+    },
+    {
+        "user_feedback": "Sen kimsan?",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiman. Sizga kompaniya haqida yordam bera olish uchun shug'ullanaman. Agar sizda savollar bo'lsa, menga yozishingiz mumkin.",
+        "timestamp": 19482.953
+    },
+    {
+        "user_feedback": "Menga 172 farmatdagi b2 qog‘oz kerak 10 tonna",
+        "ai_response": "Kechirasiz, lekin biz 10 tonna miqdoridagi B2 qog'ozni ta’minlashimiz mumkin emas. Biz faqat kichik miqdorda buyurtmalar qabul qilamiz. Agar sizga yordam bera olsam, boshqa savollaringiz bo‘lsa, yoki kichik miqdorda B2 qog'oz kerak bo‘lsa, menga xabardor bo‘ling. Rahmat!",
+        "timestamp": 19655.296
+    },
+    {
+        "user_feedback": "Matbaa poper qo‘g‘oz ishlab chiqarish zavodida qanday qog‘oz turlari mavjud",
+        "ai_response": "Matbaa poper qog'oz ishlab chiqarish zavodlarida odatda quyidagi qog'oz turlari mavjud:\n\n1. LC Karton: Yorqin yoki qalin karton turi, matnli qog'ozni qo'llash uchun idealdir.\n\n2. HC Karton: Yorqin va kuchli karton turi, matnli qog'ozni qo'llash uchun mo'ljallangan.\n\n3. K0, K1, B2+ Kartonlar: Bu kartonlar o'lcham va qalinlik bo'yicha turli turdagi kartonlardir, matnli qog'ozni qo'llashda ishlatiladi.\n\n4. Ofset Bosma: Ofset bosma qog'ozlari yorqin va yopiq matnli bosma uchun mo'ljallangan.\n\n5. Laminatsiya: Matnli qog'ozni himoya qilish uchun plastik film bilan qoplash jarayoni.\n\n6. Kesish xizmatlari: Qog'ozni kerakli o'lcham va shaklda kesib chiqish xizmatlari.\n\nBu turdagi qog'ozlar matbaa va bos",
+        "timestamp": 19709.546
+    },
+    {
+        "user_feedback": "Етказиб берасизми",
+        "ai_response": "Ha, biz LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlarini taklif qiladigan Matbaa Paper kompaniyasining yordamchilariyiz. Agar sizning boshqa savollaringiz bo'lsa, bizga yozing, bizning yordamchilarimiz sizga yordam bera oladilar.",
+        "timestamp": 19843.125
+    },
+    {
+        "user_feedback": "Нархи канча",
+        "ai_response": "Uzr, men narxlarni ko‘rsatolmayman. Agar sizga ma’lumot kerak bo‘lsa, iltimos, matbaa paper mahsulotlariga oid savol bering. Mening yordamim bilan sizga yordam bera olishim mumkin. Rahmat!",
+        "timestamp": 20012.046
+    },
+    {
+        "user_feedback": "?",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmay qolganman? Matbaa Paper kompaniyasining mahsulotlari yoki xizmatlari haqida savol bering, yordam bera olaman.",
+        "timestamp": 20105.015
+    },
+    {
+        "user_feedback": "Неча %макулатура",
+        "ai_response": "Matbaa Paper kompaniyasi sifatli kartonlar ishlab chiqaradi, lekin maalesef %makuлатura sotishni taklif etmaydi. Agar sizga qanday yordam bera olishim mumkin bo'lsa, menga yordam bering.",
+        "timestamp": 20105.078
+    },
+    {
+        "user_feedback": "К0 когозини таркиби",
+        "ai_response": "K0 karton, yoki \"картон 0\", odatda yopiq qog'ozdan yasalgan va yorqinlik darajasiga ega bo'lgan qog'oz turidir. Bu karton turining eng yaxshi xususiyati yorqin va qalin bo'lishi, shuningdek yopiq va qalinlik darajasini saqlab qolishi va yorqin ranglarni yaxshi ko'rsatishi hisoblanadi. K0 karton, sun'iy intellektli mahsulotlar, o'yinlar, kitoblar va boshqa ko'p sonli mahsulotlarni qadoqlash uchun keng qo'llaniladi.",
+        "timestamp": 20107.687
+    },
+    {
+        "user_feedback": "Ту параметирлари хакда малумот бер",
+        "ai_response": "Tabriklayman! Matbaa Paper kompaniyasi mahsulotlarini va xizmatlarini ta’kidlay olaman. Biz LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlari kabi turli turdagi matbaaviy mahsulotlar taklif qilamiz. LC karton yengil va qisqa miqdorda karton bo'lib, ko'p turdagi matbaa mahsulotlarini ishlab chiqishda foydalaniladi. HC karton esa qalin va qisqa miqdorda karton bo'lib, sifatli matbaa mahsulotlarini ishlab chiqishda yaxshi natijalar beradi. K0, K1, B2+ kartonlar esa turli xil xususiyatlarga ega bo'lib, har birining alohida foydalanish sohalariga ega.\n\nAgar boshqa savollaringiz bo'lsa, yoki qo'llab-quvvatlash kerak bo'lsa, menga xabardor bo'ling!",
+        "timestamp": 20192.031
+    },
+    {
+        "user_feedback": "Когоз учун кимга буюртма бкраман",
+        "ai_response": "Kogoz uchun karton bo'lmagan mahsulotlar sotuvchilari uchun buyurtma berishingiz mumkin. Biz LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlari sotib olishingiz mumkin. Agar sizga qanday yordam bera olishimizni bilmohlmasangiz, iltimos, savol bering va sizga yordam bera olishga harakat qilamiz. Rahmat!",
+        "timestamp": 21696.515
+    },
+    {
+        "user_feedback": "Who are you?",
+        "ai_response": "I am an AI assistant working for Matbaa Paper company. I provide information about the company, its products, technical specifications, and services to customers in a professional, concise, and clear manner. I can help you with questions related to products such as LC cardboard, HC cardboard, K0, K1, B2+ cardboards, offset printing, lamination, cutting services, and other services offered by the company. Feel free to ask me any questions within the scope of the company's products and services.",
+        "timestamp": 60147.109
+    },
+    {
+        "user_feedback": "Sen nimaga asoslanib ishlaysan?\nMaxsus o'qitilganmisan?",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiyman. Men kompaniya mahsulotlari va xizmatlari to‘g‘risida ma’lumot berish uchun dastlabki o‘rganish jarayonidan o‘tganman. Men reklama qiluvchi emasman, balki savol-javob asosida foydalanuvchilarga yordam beruvchi texnik yordamchiman. Men sizning savollaringizga yaxshi va aniq javoblar berishga intilganman. Agar biron bir savol yoki maqola bo‘lsa, menga yozishingiz mumkin. Rahmat!",
+        "timestamp": 60180.109
+    },
+    {
+        "user_feedback": "Senda dataset bormi?",
+        "ai_response": "Kechirasiz, lekin men datasetlarga ega emasman. Agar sizga boshqa savollar bo'lsa yordam bera olishim mumkin. Iltimos, yordam bera olish uchun yana savol bering. Rahmat!",
+        "timestamp": 60208.296
+    },
+    {
+        "user_feedback": "Unda qanday ishlayabsan",
+        "ai_response": "Matbaa Paper kompaniyasining mahsulotlarini va xizmatlarini ta’riflash uchun mening bilimlarimdan foydalanishingiz mumkin. LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlari kabi mahsulotlar haqida savollaringiz bo'lsa, men ularga qisqa va aniq javoblar beraman. Boshqa savollaringiz bo'lsa, menga yozishingiz mumkin. Rahmat!",
+        "timestamp": 60220.203
+    },
+    {
+        "user_feedback": "Matbaa Paper kim?",
+        "ai_response": "Matbaa Paper kompaniyasi o'zining yuqori sifatli karton va qog'oz mahsulotlari bilan mashhur bo'lgan bir matbaa materiallari ishlab chiqaruvchi kompaniya. LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlari kabi turdagi mahsulotlar taklif qiladi. Matbaa Paper kompaniyasi mijozlarga yuqori sifatli, professional xizmatlar taqdim etadi.",
+        "timestamp": 60240.64
+    },
+    {
+        "user_feedback": "Ularga aloqaga chiqishim uchun nomer qoldira olasanmi?",
+        "ai_response": "Kechirasiz, men sizning shaxsiy ma'lumotlaringizga ega emasman va siz bilan aloqaga chiqishim mumkin emas. Agar sizda boshqa savollar bo'lsa yoki yordam kerak bo'lsa, menga yozishingiz mumkin. Rahmat!",
+        "timestamp": 60273.484
+    },
+    {
+        "user_feedback": "plyonkali termal laminatsiya mashinasi daqiqasiga qancha laminatsiya amalga oshiradi?",
+        "ai_response": "Plyonkali termal laminatsiya mashinasi har bir daqiqa davomida ortalama 1 metr kvadratlik laminatsiya ishini bajaradi. Bunday mashinalar tezlik va qulaylik uchun dizayn qilinganligi uchun, lekin amalga oshiriladigan ishning turiga va qulaylik darajasiga qarab bu miqdorni o'zgartirish mumkin.",
+        "timestamp": 60393.937
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Matbaa Paper kompaniyasiga qiziqishingiz bo'yicha savollaringiz bormi? Menga yordam bering, menga ishonishingiz mumkin.",
+        "timestamp": 62456.812
+    },
+    {
+        "user_feedback": ".\\",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Matbaa Paper kompaniyasiga qiziqishingiz bo‘lsa, savollaringizni yuboring, yordam bera olamiz.",
+        "timestamp": 62475.265
+    },
+    {
+        "user_feedback": "Mersedes Benz",
+        "ai_response": "Kechirasiz, men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiman va Mersedes Benz haqida ma'lumot berolmayman. Agar sizga karton mahsulotlari yoki boshqa savollar bo'lsa, yordam bera olishim mumkin. Rahmat!",
+        "timestamp": 66593.109
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Matbaa Paper kompaniyasiga qiziqishingiz bo'yicha savollaringiz bormi? Menga yordam bering, menga yordam bera olishmaymiz.",
+        "timestamp": 68396.812
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Iltimos, savol yoki muammoingizni yozing, yordam bera olamiz.",
+        "timestamp": 68440.218
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Matbaa Paper kompaniyasiga qiziqishingiz bo'yicha savollaringiz bormi? Menga yordam bering, hozirga qadar qanday yordam bera olishim mumkinligini aytib bering.",
+        "timestamp": 68459.796
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Matbaa Paper kompaniyasiga qiziqishingiz bo'yicha savollaringiz bormi? Menga yordam bera olishingizni so'rang!",
+        "timestamp": 68470.781
+    },
+    {
+        "user_feedback": ".",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz? Iltimos, savol yoki murojaatingizni yozing, sizga yordam bera olishga harakat qilamiz.",
+        "timestamp": 72555.937
+    },
+    {
+        "user_feedback": "hey bot",
+        "ai_response": "Salom! Sizga qanday yordam bera olishim mumkin?",
+        "timestamp": 109842.953
+    },
+    {
+        "user_feedback": "sen kimsan?",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiman. Sizga kompaniya mahsulotlari, xizmatlar va texnik xususiyatlari haqida ma’lumot berishga yordam beraman. Agar savollaringiz bo'lsa, menga yozishingiz mumkin.",
+        "timestamp": 109854.812
+    },
+    {
+        "user_feedback": "ma'lumot ber",
+        "ai_response": "Tabriklayman, siz Matbaa Paper kompaniyasining rasmiy internet saytiga xush kelibsiz! Biz LC karton, HC karton, K0, K1, B2+ kartonlar, ofset bosma, laminatsiya, kesish xizmatlari sotishini olib boramiz. LC kartonlar yengil, qalin va yorqin turdagi kartonlardir. HC kartonlar esa yorqin va qalinlik darajasida yuqori sifatga ega bo'lgan kartonlardir. K0, K1, B2+ kartonlar esa turli xil turlardagi kartonlardir. Ofset bosma xizmati orqali matnlar, afishalar va boshqa chiqimlar uchun yuqori sifatli bosma xizmatlarini taklif etamiz. Laminatsiya xizmati orqali hujjatlarni qalin va himoyalangan qilib, ularni uzun muddat boyicha saqlashingiz mumkin. Kesish xizmatlari esa hujjatlarni kerakli o'lchamlarga kesib chiqish imkoniyatini beradi. Agar boshqa savollar bo",
+        "timestamp": 109873.062
+    },
+    {
+        "user_feedback": "hey",
+        "ai_response": "Salom! Sizga qanday yordam bera olishmaymiz?",
+        "timestamp": 110469.562
+    },
+    {
+        "user_feedback": "sen kimsan",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiman. Sizga qanday yordam bera olishim mumkin?",
+        "timestamp": 110478.843
+    },
+    {
+        "user_feedback": "kompaniya haqida va uning qadriyatlari haqida ayt",
+        "ai_response": "Matbaa Paper kompaniyasi 2021-yilda asos solingan bo'lib, 15 yillik tajribaga ega. Kompaniya DCS, QCS sifat nazorati tizimlari bilan faoliyat yuritadi.",
+        "timestamp": 110501.171
+    },
+    {
+        "user_feedback": "qadriyatlari haqida?",
+        "ai_response": "Qadriyatlar - bu kompaniya ichidagi amalga oshiriladigan qoidalardir, joriy tartib va tartibga solishning asosiy printsipiga asoslangan. Matbaa Paper kompaniyasining qadriyatlari uning faoliyatini rivojlantirish, ish faoliyatini mustahkamlash va texnik jarayonlarni yanada yaxshilashga yo'naltiriladi. Qadriyatlarning buzilishi halida, javobgarlikni olish uchun zarur jarimalar o'tkaziladi.",
+        "timestamp": 110520.625
+    },
+    {
+        "user_feedback": "mahsulotlar haqida ayt",
+        "ai_response": "Matbaa Paper kompaniyasining mahsulotlari qoplangan kartonlar (LC 3, LC 4), past qoplamali karton (LC), yuqori qoplangan karton (HC), tsellyulozali karton (K0), bo‘yalgan karton (K1), va 100g / 120g bo‘lgan B2+ qatlamlarini o‘z ichiga oladi.",
+        "timestamp": 110553.437
+    },
+    {
+        "user_feedback": "to'liq va tushunarli ma'lumot kerak",
+        "ai_response": "Matbaa Paper kompaniyasi 2021-yilda asos solingan va 15 yillik tajribaga ega. Uning mahsulotlari LC 3, LC 4, LC, HC, K0, K1, B2+ 100g / 120g kabi qoplangan kartonlar va tsellyulozali kartonlardan iborat. Kompaniya ofset bosib chiqarish, laminatsiya, kesish xizmatlari bilan shug'ullanadi. Laboratoriya imkoniyatlari esa Crush Tester, Glossimetr, Oqlik o‘lchagich, Cobb yutilish qurilmasi kabi vositalardan foydalanadi.",
+        "timestamp": 110578.578
+    },
+    {
+        "user_feedback": "men o'z biznesim uchun karton qog'oz olmoqchiman. qaysi birini maslahat berasan?",
+        "ai_response": "Bizning kompaniyamizda sizning biznesingiz uchun quyidagi karton qog'oz turini maslahat beramiz:\n- LC 3, LC 4 (qoplangan karton)\n- LC (past qoplamali karton)\n- HC (yuqori qoplangan karton)\n- K0 (tsellyulozali karton)\n- K1 (bo‘yalgan karton)\n- B2+ 100g / 120g\n\nUshbu turdagi karton qog'ozlarimizning har biri yuqori sifatli va sifat nazoratida o'tkaziladi. Agar qo‘shimcha savollar yoki ma'lumotlar kerak bo'lsa, bizga yozish yoki qo'llab-quvvatlash uchun xizmatlarimizga murojaat qilishingiz mumkin. Rahmat!",
+        "timestamp": 110626.078
+    },
+    {
+        "user_feedback": "sen kimsan?",
+        "ai_response": "Men \"Matbaa Paper\" kompaniyasining sun’iy intellektli yordamchisiman. Kompaniya 2021-yilda asos solingan bo'lib, karton mahsulotlari, ofset bosib chiqarish, laminatsiya va kesish xizmatlari bilan shug'ullanadi.",
+        "timestamp": 111676.468
+    },
+    {
+        "user_feedback": "Hey sen kimsan",
+        "ai_response": "Men Matbaa Paper kompaniyasining sun’iy intellektli yordamchisiyman. Agar sizning savolingiz bo'yicha yordam kerak bo'lsa, xush kelibsiz!",
+        "timestamp": 112923.359
+    },
+    {
+        "user_feedback": "Nimalarni bilasan?",
+        "ai_response": "Men \"Matbaa Paper\" kompaniyasining mahsulotlari va xizmatlariga oid ma'lumotlar berishim mumkin. Quyidagi mahsulotlar va xizmatlar mavjud:\n\n- LC 3, LC 4 (qoplangan karton)\n- LC (past qoplamali karton)\n- HC (yuqori qoplangan karton)\n- K0 (tsellyulozali karton)\n- K1 (bo‘yalgan karton)\n- B2+ 100g / 120g\n\n- Ofset bosib chiqarish (Komori 644L)\n- Laminatsiya (avtomatik termal)\n- Yassi kesish va 4 tomonlama aniqlikdagi kesish\n- Qattiq kesish (gofrokarton va konteyner)\n\nUshbu mahsulotlar va xizmatlar \"Matbaa Paper\" kompaniyasining asosiy faoliyat yo‘nalishlari hisoblanadi. Agar boshqa savollaringiz bo‘lsa, yordam bera olaman.",
+        "timestamp": 112943.234
+    }
+]
